@@ -11,7 +11,13 @@ You can find my articles on my [Google Scholar](https://scholar.google.com.hk/ci
 # 📝 Representative papers  
 
 # 2027
-*   <p align="justify"> <b><font face="Times New Roman" color=black size=4> [NDSS'27]</font></b> Haotian Deng, Meng Hao, Hanxiao Chen, Xinyuan Qian,  <u><b><font face="Times New Roman" color=black size=4> Guowen Xu</font></b></u>, Hongwei Li, Chaoshun Zuo.Beyond Sensitive APIs: Detecting Access Control Flaws at Sensitive Callsites in Android Firmware. <font face="Times New Roman" color=black size=4> The Network and Distributed System Security (NDSS) Symposium</font>, 2027.(<font face="Times New Roman" color=red size=4> CCF A</font>)
+*   <p align="justify"> <b><font face="Times New Roman" color=black size=4> [AAAI'27]</font></b> Hangcheng Cao, Pengwei Wang, <u><b><font face="Times New Roman" color=black size=4> Guowen Xu</font></b></u>, Ziyang He, Xinyuan Qian, Chaoshun Zuo, Haonan An, Shinan Liu, Hongwei Li. DiMo-VAD: Disagreement-Triggered Cooperation–Debate Reasoning with Role-Aware Temporal Memory for Video Anomaly Detection. <font face="Times New Roman" color=black size=4> The Forty-First AAAI Conference on Artificial Intelligence (AAAI)</font>, 2027.(<font face="Times New Roman" color=red size=4> CCF A</font>)
+
+* <p align="justify"> <b><font face="Times New Roman" color=black size=4> [AAAI'27]</font></b>Jian Xiong, Wenbo Jiang, Zihan Wang, Rui Zhang, Wenshu Fan, Hongwei Li, <u><b><font face="Times New Roman" color=black size=4> Guowen Xu</font></b></u>. InkShield: Writing Style Protection Against Unauthorized Handwriting Mimicry. <font face="Times New Roman" color=black size=4> The Forty-First AAAI Conference on Artificial Intelligence (AAAI)</font>, 2027.(<font face="Times New Roman" color=red size=4> CCF A</font>)
+
+* <p align="justify"> <b><font face="Times New Roman" color=black size=4> [AAAI'27]</font></b> Rui Zhang, Wenbo Jiang, Hongwei Li, Zihan Wang, Rui Zhang, Chaoshun Zuo, Jianfei Sun, <u><b><font face="Times New Roman" color=black size=4> Guowen Xu</font></b></u>. Trigger the Straggler: Load Hijack on Mixture-of-Experts LLMs. <font face="Times New Roman" color=black size=4> The Forty-First AAAI Conference on Artificial Intelligence (AAAI)</font>, 2027.(<font face="Times New Roman" color=red size=4> CCF A</font>)
+
+*    <p align="justify"> <b><font face="Times New Roman" color=black size=4> [NDSS'27]</font></b> Haotian Deng, Meng Hao, Hanxiao Chen, Xinyuan Qian,  <u><b><font face="Times New Roman" color=black size=4> Guowen Xu</font></b></u>, Hongwei Li, Chaoshun Zuo.Beyond Sensitive APIs: Detecting Access Control Flaws at Sensitive Callsites in Android Firmware. <font face="Times New Roman" color=black size=4> The Network and Distributed System Security (NDSS) Symposium</font>, 2027.(<font face="Times New Roman" color=red size=4> CCF A</font>)
 
 
 # 2026
