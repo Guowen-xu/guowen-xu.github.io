@@ -65,6 +65,8 @@ You can find my articles on my [Google Scholar](https://scholar.google.com.hk/ci
 
 * <p align="justify">  <b><font face="Times New Roman" color=black size=4> [TIFS'26]</font></b> Yongliang Chen,Jinghang Wen,Ruoqin Tang,Tao Ni,<u><b><font face="Times New Roman" color=black size=4> Guowen Xu</font></b></u>,Chaoshun Zuo,Wei-Bin Lee, Qingchuan Zhao,Cong Wang.Uncovering and Measuring Privacy Leakage in Mobile Remote Logging at Scale. <font face="Times New Roman" color=black size=4> IEEE Transactions on Information Forensics and Security(TIFS)</font>, 2026.(<font face="Times New Roman" color=red size=4> CCF A</font>)
 
+* <p align="justify"> <b><font face="Times New Roman" color=black size=4> [TDSC'26]</font></b> Liangguo Chen,Hanwei Chen,Xingshu Chen,Shuyu Jiang,Hao Ren, <u><b><font face="Times New Roman" color=black size=4> Guowen Xu</font></b></u>. Alert2Event: Efficient Security Alert Analysis via Behavior Modeling. <font face="Times New Roman" color=black size=4> IEEE Transactions on Dependable and Secure Computing(TDSC)</font>, 2026.(<font face="Times New Roman" color=red size=4> CCF A</font>)
+
 
 
 
