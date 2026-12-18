@@ -12,6 +12,8 @@ You can find my articles on my [Google Scholar](https://scholar.google.com.hk/ci
 
 # 2027
 
+*  <p align="justify">  <b><font face="Times New Roman" color=black size=4> [ICLR'27]</font></b> Haonan An, Yihang Tao, Yebin Zheng, Zihan Fang,  Guang Hua, Hangcheng Cao, <u><b><font face="Times New Roman" color=black size=4> Guowen Xu</font></b></u>, Yuguang Fang.Continuous Syndrome Forensics for Proactive Image Manipulation Localization and Reconstruction. <font face="Times New Roman" color=black size=4> International Conference on Learning Representations(ICLR)</font>, 2027.(<font face="Times New Roman" color=red size=4> CCF A</font>)
+
 * <p align="justify"> <b><font face="Times New Roman" color=black size=4> [USENIX Security'27]</font></b> Caokai Liang, Xinyuan Qian, Xiangfu Song, Hongwei Li, <u><b><font face="Times New Roman" color=black size=4> Guowen Xu*</font></b></u>. Chameleon: Compute in HE, Re-encode via MPC for Private Transformer Inference. <font face="Times New Roman" color=black size=4> The 36th USENIX Security Symposium (USENIX Security)</font>, 2027.(<font face="Times New Roman" color=red size=4> CCF A</font>)
 *   <p align="justify"> <b><font face="Times New Roman" color=black size=4> [AAAI'27]</font></b> Hangcheng Cao, Pengwei Wang, <u><b><font face="Times New Roman" color=black size=4> Guowen Xu</font></b></u>, Ziyang He, Xinyuan Qian, Chaoshun Zuo, Haonan An, Shinan Liu, Hongwei Li. DiMo-VAD: Disagreement-Triggered Cooperation–Debate Reasoning with Role-Aware Temporal Memory for Video Anomaly Detection. <font face="Times New Roman" color=black size=4> The Forty-First AAAI Conference on Artificial Intelligence (AAAI)</font>, 2027.(<font face="Times New Roman" color=red size=4> CCF A</font>)
 
